@@ -1,0 +1,24 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# editors / logs
+.idea/
+.vscode/
+logs/
+lightning_logs/
+
+# heavy regenerable artifacts - reports and metrics are committed, model weights are not
+*.ckpt
+tft_results/
+
+# notebook checkpoints
+.ipynb_checkpoints/

@@ -1,0 +1,8 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+"""Data package - loading, preprocessing, dataset building."""
+from .loader import find_csv, load_and_report, load_panel, split_panel
+from .preprocessing import preprocess, chronological_split
+from .dataset import build_datasets
+
+__all__ = ["find_csv", "load_and_report", "load_panel", "split_panel", "preprocess",
+           "chronological_split", "build_datasets"]
